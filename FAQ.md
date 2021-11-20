@@ -1,3 +1,7 @@
+**Q: Why are there no React components?**
+
+Every project has different requirements and paradigms. Although we've previously done this, we discovered that 90% of the users of the React package were just copying the HTML markup and modifying the internal components anyway. For this reason, it doesn't make a lot of sense for us to maintain a package that doesn't offer as much benefit.
+
 **Q: What does Jupiter give me that other design systems don't?**
 
 Versatility and working components out of the box. TailwindCSS, for example, is great for stying in general, but it requires styling _everything_ with many classes (which, of course, can be reduced via their `@apply` attribute). Bootstrap is great for the same reason, but slightly more user friendly.
